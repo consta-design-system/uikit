@@ -2584,17 +2584,16 @@
   resolved "https://registry.yarnpkg.com/@consta/header/-/header-3.1.0.tgz#a2937c58af238b7453a253c81c706dc2805c6688"
   integrity sha512-wo5ayLZPa9Xthv1lWBlAYVERA7AShQ0gLUxrdpbQjnYSyqQ9lPFjKF5TRMaceIcI8xVDru40EngarHTZtPL+Qg==
 
-"@consta/icons@^1.7.1":
+"@consta/icons@https://pkg.pr.new/consta-design-system/icons/@consta/icons@135cb19":
   version "1.7.1"
-  resolved "https://registry.yarnpkg.com/@consta/icons/-/icons-1.7.1.tgz#438d6fc7cb20ac1db67cc9502aa06eb83682ac62"
-  integrity sha512-ZFngpjo9MlVyNnRU0SJqg2kbzHmh41ydqCYLOWokvhPjlgqUS7W+R38+dHSpIMyMe33wKBvF8LciSqhGwmuP9w==
+  resolved "https://pkg.pr.new/consta-design-system/icons/@consta/icons@135cb19#2fe5484814cbb108e843d4430534dddf5b165ceb"
 
-"@consta/stand@https://pkg.pr.new/consta-design-system/stand/@consta/stand@73a81c3":
+"@consta/stand@https://pkg.pr.new/consta-design-system/stand/@consta/stand@f518ce1":
   version "0.0.163-alpha"
-  resolved "https://pkg.pr.new/consta-design-system/stand/@consta/stand@73a81c3#2f42112f63d3a00246fb3e21dbaaea2c72c530c0"
+  resolved "https://pkg.pr.new/consta-design-system/stand/@consta/stand@f518ce1#6eb160c87248829c0fee5a12531eb73efe649c55"
   dependencies:
     "@consta/header" "^3.1.0"
-    "@consta/icons" "^1.7.1"
+    "@consta/icons" "https://pkg.pr.new/consta-design-system/icons/@consta/icons@135cb19"
     "@consta/uikit" "https://pkg.pr.new/consta-design-system/uikit/@consta/uikit@55b1010"
     "@mdx-js/loader" "^2.3.0"
     "@mdx-js/react" "^2.3.0"
