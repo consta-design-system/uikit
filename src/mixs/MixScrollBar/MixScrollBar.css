@@ -1,3 +1,10 @@
+/* 
+  управление миксином через переменные 
+  --mix-scroll-bar-size 
+  --mix-scroll-bar-trackSize
+  --mix-scroll-bar-invisible
+ */
+
 .MixScrollBar {
   --scrollbar-resizer-transparent-color: rgb(0 0 0 / 0);
   --scrollbar-resizer-color: var(--color-control-typo-placeholder);
@@ -101,5 +108,45 @@
       background-repeat: no-repeat;
       background-size: calc(100% - 2px) calc(100% - 2px);
     }
+  }
+}
+
+@container style(--mix-scroll-bar-size: xs) {
+  .MixScrollBar {
+    --webkit-scrollbar-size: var(--space-2xs);
+    --native-scrollbar-size: none;
+  }
+}
+
+@container style(--mix-scroll-bar-size: s) {
+  .MixScrollBar {
+    --webkit-scrollbar-size: var(--space-xs);
+    --native-scrollbar-size: thin;
+  }
+}
+
+@container style(--mix-scroll-bar-size: m) {
+  .MixScrollBar {
+    --webkit-scrollbar-size: var(--space-s);
+    --native-scrollbar-size: auto;
+  }
+}
+
+@container style(--mix-scroll-bar-trackSize: native) {
+  .MixScrollBar {
+    --webkit-scrollbar-width: auto;
+  }
+}
+
+@container style(--mix-scroll-bar-trackSize: auto) {
+  .MixScrollBar {
+    --webkit-scrollbar-width: var(--webkit-scrollbar-size);
+  }
+}
+
+@container style(--mix-scroll-bar-invisible: true) {
+  .MixScrollBar {
+    --native-scrollbar-size: none;
+    --webkit-scrollbar-display: none;
   }
 }

@@ -1,5 +1,16 @@
 import { MixScrollBarExample } from './examples/MixScrollBarExample/MixScrollBarExample';
 import { MixScrollBarExampleSize } from './examples/MixScrollBarExampleSize/MixScrollBarExampleSize';
+import { MixScrollBarExampleCssVar } from './examples/MixScrollBarExampleCssVar/MixScrollBarExampleCssVar';
+import { MdxTabs, MdxMenu } from '@consta/stand';
+
+<MdxMenu>
+
+- [Импорт](#импорт)
+- [Список свойств](#список-свойств)
+- [Пример использования](#пример-использования)
+- [Управление свойствами с помощью CSS-переменных](#управление-свойствами-с-помощью-css-переменных)
+
+</MdxMenu>
 
 ```tsx
 import { cnMixScrollBar } from '@consta/uikit/MixScrollBar';
@@ -19,10 +30,13 @@ import { cnMixSpace } from '@consta/uikit/MixSpace';
 
 | Свойство     | Тип или варианты значения | По умолчанию | Описание             |
 | ------------ | ------------------------- | ------------ | -------------------- |
-| `size?`      | `'xs','s','m'`            | `'m'`        | Размер скроллбара    |
+| `size?`      | `'xs'` \| `'s'` \| `'m'`  | `'m'`        | Размер скроллбара    |
+| `trackSize?` | `'auto'` \| `'native'`    | `'native'`   | Размер размер трека  |
 | `invisible?` | `boolean`                 | -            | Видимость скроллбара |
 
 ## Пример использования
+
+<MdxTabs>
 
 ```tsx
 import React from 'react';
@@ -52,3 +66,59 @@ export const MixScrollBarExample = () => {
 ```
 
 <MixScrollBarExample />
+
+</MdxTabs>
+
+## Управление свойствами с помощью CSS-переменных
+
+С помощью CSS-переменных можно установить свойствами миксина `MixScrollBar`. Переменные нужно указывать в родительском блоке.
+
+| Свойство                     | Тип или варианты значения | Описание             |
+| ---------------------------- | ------------------------- | -------------------- |
+| `--mix-scroll-bar-size`      | `'xs'` \| `'s'` \| `'m'`  | Размер скроллбара    |
+| `--mix-scroll-bar-trackSize` | `'auto'` \| `'native'`    | Размер размер трека  |
+| `--mix-scroll-bar-invisible` | `boolean`                 | Видимость скроллбара |
+
+<MdxTabs>
+
+```css
+.MixScrollBarExampleCssVar {
+  /* Управление миксином через переменные */
+  --mix-scroll-bar-size: xs;
+
+  &-ScrollContainer {
+    width: 200px;
+    height: 200px;
+    overflow: auto;
+    border: 1px solid var(--color-bg-border);
+  }
+
+  &-InnerContent {
+    width: 800px;
+    height: 800px;
+    background: var(--color-bg-brand);
+  }
+}
+```
+
+```tsx
+const MixScrollBarExampleCssVar = () => {
+  return (
+    <Example>
+      <div className={cnMixScrollBarExampleCssVar()}>
+        <div
+          className={cnMixScrollBarExampleCssVar('ScrollContainer', [
+            cnMixScrollBar(),
+          ])}
+        >
+          <div className={cnMixScrollBarExampleCssVar('InnerContent')} />
+        </div>
+      </div>
+    </Example>
+  );
+};
+```
+
+<MixScrollBarExampleCssVar />
+
+</MdxTabs>

@@ -1,0 +1,17 @@
+.MixScrollBarExampleCssVar {
+  /* Управление миксином через переменные */
+  --mix-scroll-bar-size: xs;
+
+  &-ScrollContainer {
+    overflow: auto;
+    width: 200px;
+    height: 200px;
+    border: 1px solid var(--color-bg-border);
+  }
+
+  &-InnerContent {
+    width: 800px;
+    height: 800px;
+    background: var(--color-bg-brand);
+  }
+}
