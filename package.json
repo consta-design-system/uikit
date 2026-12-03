@@ -16,15 +16,14 @@
   "peerDependencies": {
     "@bem-react/classname": "^1.8.0",
     "@bem-react/classnames": "^1.5.0",
-    "@consta/icons": "https://pkg.pr.new/consta-design-system/icons/@consta/icons@c656eed",
+    "@consta/icons": "1.7.1",
     "@reatom/core": "^1001.3.0",
-    "@reatom/react": "https://pkg.pr.new/@reatom/react@8e287d5",
+    "@reatom/react": "^1001.0.1",
     "compute-scroll-into-view": "^3.1.1",
     "date-fns": "^4.1.0",
     "react": ">= 19.2.7 | >= 18.3.0",
     "react-dropzone": "^14.2.3",
-    "react-imask": "^7.6.1",
-    "react-textarea-autosize": "^8.5.3"
+    "react-imask": "^7.6.1"
   },
   "files": [
     "*",

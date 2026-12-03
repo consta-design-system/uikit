@@ -1,9 +1,9 @@
 import { knobBoolean, knobNumber } from '@consta/stand';
-import { reatomFactoryComponent } from '@reatom/react';
 import React from 'react';
 
 import { Badge } from '##/components/Badge';
 import { cnMixPopoverAnimate } from '##/mixs/MixPopoverAnimate';
+import { reatomFactoryComponent } from '##/utils/state/reatomFactoryComponent';
 
 import { Transition } from '..';
 
