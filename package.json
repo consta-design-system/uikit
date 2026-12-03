@@ -23,8 +23,7 @@
     "date-fns": "^4.1.0",
     "react": ">= 19.2.7 | >= 18.3.0",
     "react-dropzone": "^14.2.3",
-    "react-imask": "^7.6.1",
-    "react-textarea-autosize": "^8.5.3"
+    "react-imask": "^7.6.1"
   },
   "files": [
     "*",
