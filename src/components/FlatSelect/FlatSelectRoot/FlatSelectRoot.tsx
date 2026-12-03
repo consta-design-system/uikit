@@ -1,13 +1,13 @@
 import './FlatSelectRoot.css';
 
 import { AtomLike } from '@reatom/core';
-import { useAtom } from '@reatom/react';
 import React, { forwardRef } from 'react';
 
 import { Direction, Popover } from '##/components/Popover';
 import { Transition } from '##/components/Transition';
 import { animateTimeout, cnMixPopoverAnimate } from '##/mixs/MixPopoverAnimate';
 import { cn } from '##/utils/bem';
+import { useAtom } from '##/utils/state/reatomReact';
 import { PropsWithHTMLAttributesAndRef } from '##/utils/types/PropsWithHTMLAttributes';
 
 export type FlatSelectRootProps = PropsWithHTMLAttributesAndRef<

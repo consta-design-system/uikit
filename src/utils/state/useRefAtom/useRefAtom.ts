@@ -1,6 +1,6 @@
-import { useAction } from '@reatom/react';
 import { RefCallback } from 'react';
 
+import { useAction } from '##/utils/state/reatomReact';
 import { useCreateAtom } from '##/utils/state/useCreateAtom';
 
 export const useRefAtom = <T extends HTMLElement>() => {

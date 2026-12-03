@@ -1,5 +1,6 @@
 import { Atom, AtomLike, Computed } from '@reatom/core';
-import { useAtom } from '@reatom/react';
+
+import { useAtom } from '##/utils/state/reatomReact';
 
 export const useCreateAtom: {
   <Target extends AtomLike>(

@@ -1,12 +1,12 @@
 import { IconSun } from '@consta/icons/IconSun';
 import { clearStack, context, top } from '@reatom/core';
-import { reatomContext } from '@reatom/react';
 import { act, fireEvent } from '@testing-library/react';
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { describe, expect, test, vi } from 'vitest';
 
 import { getByMap } from '##/utils/getByMap';
+import { reatomContext } from '##/utils/state/reatomReact';
 import { createRoot, TestContext, testRootId } from '##/utils/vitest';
 
 import { Badge } from '../../Badge/Badge';

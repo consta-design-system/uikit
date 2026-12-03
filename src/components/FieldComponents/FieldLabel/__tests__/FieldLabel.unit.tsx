@@ -1,5 +1,4 @@
 import { clearStack, context, top } from '@reatom/core';
-import { reatomContext } from '@reatom/react';
 import { act } from '@testing-library/react';
 import React from 'react';
 import ReactDOM from 'react-dom/client';
@@ -11,6 +10,7 @@ import { cnText } from '##/components/Text';
 import { presetGpnDefault, Theme } from '##/components/Theme';
 import { cnMixSpace } from '##/mixs/MixSpace';
 import { setRef } from '##/utils/setRef';
+import { reatomContext } from '##/utils/state/reatomReact';
 import { createRoot, TestContext, testRootId, tick } from '##/utils/vitest';
 
 import { cnFieldLabel, FieldLabel } from '..';

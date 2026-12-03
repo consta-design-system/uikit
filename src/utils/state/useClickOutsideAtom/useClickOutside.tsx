@@ -1,6 +1,7 @@
 import { AtomLike } from '@reatom/core';
-import { useAction } from '@reatom/react';
 import { useEffect } from 'react';
+
+import { useAction } from '##/utils/state/reatomReact';
 
 export type UseClickOutsideHandler = (event: MouseEvent) => void;
 

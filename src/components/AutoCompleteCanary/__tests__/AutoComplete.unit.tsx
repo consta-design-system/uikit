@@ -1,5 +1,4 @@
 import { clearStack, context, sleep, top, wrap } from '@reatom/core';
-import { reatomContext } from '@reatom/react';
 import { act, fireEvent } from '@testing-library/react';
 import React from 'react';
 import ReactDOM from 'react-dom/client';
@@ -11,6 +10,7 @@ import { cnLoader } from '##/components/LoaderDeprecated';
 import { presetGpnDefault, Theme } from '##/components/Theme';
 import { animateTimeout } from '##/mixs/MixPopoverAnimate';
 import { setRef } from '##/utils/setRef';
+import { reatomContext } from '##/utils/state/reatomReact';
 import {
   createRoot,
   TestContext,

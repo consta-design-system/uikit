@@ -1,13 +1,13 @@
 import { IconComponent } from '@consta/icons/Icon';
 import { IconDinosaur } from '@consta/icons/IconDinosaur';
 import { clearStack, context, top } from '@reatom/core';
-import { reatomContext } from '@reatom/react';
 import { act, fireEvent, screen } from '@testing-library/react';
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { describe, expect, test, vi } from 'vitest';
 
 import { presetGpnDefault, Theme } from '##/components/Theme';
+import { reatomContext } from '##/utils/state/reatomReact';
 import { createRoot, TestContext, testRootId } from '##/utils/vitest';
 
 import {

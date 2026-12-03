@@ -1,8 +1,8 @@
 import { Atom, AtomLike, Computed, peek } from '@reatom/core';
-import { useAtom } from '@reatom/react';
 import { useEffect } from 'react';
 
 import { pick } from '##/utils/object';
+import { useAtom } from '##/utils/state/reatomReact';
 
 import { useCreateAtom } from '../useCreateAtom';
 

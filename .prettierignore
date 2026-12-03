@@ -1,3 +1,4 @@
 build/*
 dist/*
-CHANGELOG.md    
+CHANGELOG.md
+src/utils/state/reatomReact/*

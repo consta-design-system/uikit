@@ -1,7 +1,7 @@
 import { AtomLike } from '@reatom/core';
-import { useAtom } from '@reatom/react';
 
 import { getElementSize } from '##/hooks/useResizeObserved';
+import { useAtom } from '##/utils/state/reatomReact';
 import { useCreateAtom } from '##/utils/state/useCreateAtom';
 import { useResizeObservedAtom } from '##/utils/state/useResizeObservedAtom';
 

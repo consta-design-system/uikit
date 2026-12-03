@@ -1,12 +1,12 @@
 import { IconLeaf } from '@consta/icons/IconLeaf';
 import { clearStack, context, top } from '@reatom/core';
-import { reatomContext } from '@reatom/react';
 import { act } from '@testing-library/react';
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { describe, expect, test } from 'vitest';
 
 import { presetGpnDefault, Theme } from '##/components/Theme';
+import { reatomContext } from '##/utils/state/reatomReact';
 import { createRoot, TestContext, testRootId } from '##/utils/vitest';
 
 import { cnInformer, Informer, informerPropView } from '../Informer';

@@ -1,5 +1,4 @@
 import { clearStack, context, sleep, top, wrap } from '@reatom/core';
-import { reatomContext } from '@reatom/react';
 import { act, fireEvent } from '@testing-library/react';
 import React from 'react';
 import ReactDOM from 'react-dom/client';
@@ -8,6 +7,7 @@ import { describe, expect, test, vi } from 'vitest';
 import { IconMock, iconMockText } from '##/../__mocks__/IconMock';
 import { presetGpnDefault, Theme } from '##/components/Theme';
 import { animateTimeout } from '##/mixs/MixPopoverAnimate';
+import { reatomContext } from '##/utils/state/reatomReact';
 import {
   createRoot,
   TestContext,

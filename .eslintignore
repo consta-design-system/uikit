@@ -1,5 +1,6 @@
 !/.storybook
 node_modules/*
+src/utils/state/reatomReact/*
 build/*
 dist/*
 builder/*

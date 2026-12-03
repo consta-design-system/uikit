@@ -1,7 +1,6 @@
 import { IconComponent } from '@consta/icons/Icon';
 import { IconSelect } from '@consta/icons/IconSelect';
 import { AtomLike } from '@reatom/core';
-import { useAtom } from '@reatom/react';
 import React, { forwardRef } from 'react';
 
 import {
@@ -11,6 +10,7 @@ import {
   FieldControlLayoutProps,
   getFieldIconSize,
 } from '##/components/FieldComponents';
+import { useAtom } from '##/utils/state/reatomReact';
 
 import { cnSelectControlLayout } from './cnSelectControlLayout';
 

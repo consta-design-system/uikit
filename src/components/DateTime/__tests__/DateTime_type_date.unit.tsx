@@ -1,5 +1,4 @@
 import { clearStack, context, top } from '@reatom/core';
-import { reatomContext } from '@reatom/react';
 import { act, fireEvent } from '@testing-library/react';
 import { faIR } from 'date-fns/locale';
 import * as React from 'react';
@@ -7,6 +6,7 @@ import * as ReactDOM from 'react-dom/client';
 import { describe, expect, test, vi } from 'vitest';
 
 import { presetGpnDefault, Theme } from '##/components/Theme';
+import { reatomContext } from '##/utils/state/reatomReact';
 import { createRoot, TestContext, testRootId } from '##/utils/vitest';
 
 import { DateTime, DateTimeProps, dateTimePropView } from '../DateTime';

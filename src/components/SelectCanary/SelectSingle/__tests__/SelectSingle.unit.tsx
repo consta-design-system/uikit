@@ -1,5 +1,4 @@
 import { clearStack, context, sleep, top, wrap } from '@reatom/core';
-import { reatomContext } from '@reatom/react';
 import { act } from '@testing-library/react';
 import React from 'react';
 import ReactDOM from 'react-dom/client';
@@ -11,6 +10,7 @@ import { cnFieldControlLayout } from '##/components/FieldComponents/FieldControl
 import { cnListBox, cnListItem, cnListLoader } from '##/components/ListCanary';
 import { presetGpnDefault, Theme } from '##/components/Theme';
 import { animateTimeout } from '##/mixs/MixPopoverAnimate';
+import { reatomContext } from '##/utils/state/reatomReact';
 import {
   createRoot,
   TestContext,

@@ -1,12 +1,12 @@
 import { cnIcon } from '@consta/icons/Icon';
 import { IconAttach } from '@consta/icons/IconAttach';
 import { clearStack, context, top } from '@reatom/core';
-import { reatomContext } from '@reatom/react';
 import { act, fireEvent } from '@testing-library/react';
 import * as React from 'react';
 import ReactDOM from 'react-dom/client';
 import { describe, expect, test, vi } from 'vitest';
 
+import { reatomContext } from '##/utils/state/reatomReact';
 import { createRoot, TestContext, testRootId } from '##/utils/vitest';
 
 import {

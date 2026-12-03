@@ -1,6 +1,7 @@
 import { Computed } from '@reatom/core';
-import { reatomFactoryComponent, useAction } from '@reatom/react';
 import React, { forwardRef } from 'react';
+
+import { reatomFactoryComponent, useAction } from '##/utils/state/reatomReact';
 
 import { useSendToAtom } from '../useSendToAtom';
 

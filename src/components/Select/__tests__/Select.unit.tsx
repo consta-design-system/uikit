@@ -1,5 +1,4 @@
 import { clearStack, context, top } from '@reatom/core';
-import { reatomContext } from '@reatom/react';
 import { act, fireEvent } from '@testing-library/react';
 import * as React from 'react';
 import ReactDOM from 'react-dom/client';
@@ -10,6 +9,7 @@ import { cnSelect } from '##/components/SelectComponents/cnSelect';
 import { cnSelectLoader } from '##/components/SelectComponents/SelectLoader/SelectLoader';
 import { propForm } from '##/components/SelectComponents/types';
 import { cn } from '##/utils/bem';
+import { reatomContext } from '##/utils/state/reatomReact';
 import {
   createRoot,
   TestContext,

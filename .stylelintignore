@@ -4,3 +4,4 @@
 *.jsx
 *.md
 *.mdx
+src/utils/state/reatomReact/*

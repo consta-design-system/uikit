@@ -1,7 +1,7 @@
 import { AtomLike } from '@reatom/core';
-import { useAction } from '@reatom/react';
 import { useEffect, useMemo } from 'react';
 
+import { useAction } from '##/utils/state/reatomReact';
 import { useCreateAtom } from '##/utils/state/useCreateAtom';
 import { useSendToAtom } from '##/utils/state/useSendToAtom';
 

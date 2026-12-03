@@ -1,5 +1,4 @@
 import { clearStack, context, sleep, top, wrap } from '@reatom/core';
-import { reatomContext } from '@reatom/react';
 import { act, fireEvent } from '@testing-library/react';
 import * as React from 'react';
 import ReactDOM from 'react-dom/client';
@@ -13,6 +12,7 @@ import {
   withTooltip,
 } from '##/hocs/withTooltip';
 import { animateTimeout } from '##/mixs/MixPopoverAnimate';
+import { reatomContext } from '##/utils/state/reatomReact';
 import {
   createRoot,
   TestContext,

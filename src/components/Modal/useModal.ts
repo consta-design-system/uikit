@@ -1,10 +1,10 @@
-import { useAction, useAtom } from '@reatom/react';
 import React, { useEffect, useRef } from 'react';
 
 import { useTheme } from '##/components/Theme';
 import { useForkRef } from '##/hooks/useForkRef';
 import { useGlobalKeys } from '##/hooks/useGlobalKeys';
 import { getElementHeight } from '##/hooks/useResizeObserved';
+import { useAction, useAtom } from '##/utils/state/reatomReact';
 import { useCreateAtom } from '##/utils/state/useCreateAtom';
 import { useElementAtomEventListener } from '##/utils/state/useElementAtomEventListener';
 import { useRefAtom } from '##/utils/state/useRefAtom';

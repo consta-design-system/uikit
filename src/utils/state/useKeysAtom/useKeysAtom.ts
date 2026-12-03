@@ -1,6 +1,6 @@
 import { AtomLike } from '@reatom/core';
-import { useAction } from '@reatom/react';
 
+import { useAction } from '##/utils/state/reatomReact';
 import { useElementAtomEventListener } from '##/utils/state/useElementAtomEventListener';
 import { KeyCode } from '##/utils/types/KeyCode';
 

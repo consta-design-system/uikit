@@ -1,6 +1,5 @@
 import { IconSave } from '@consta/icons/IconSave';
 import { clearStack, context, top } from '@reatom/core';
-import { reatomContext } from '@reatom/react';
 import { act, fireEvent } from '@testing-library/react';
 import React from 'react';
 import ReactDOM from 'react-dom/client';
@@ -13,6 +12,7 @@ import { cnText } from '##/components/Text';
 import { presetGpnDefault, Theme } from '##/components/Theme';
 import { cnIconFile } from '##/fileIcons/FileIcon/FileIcon';
 import { setRef } from '##/utils/setRef';
+import { reatomContext } from '##/utils/state/reatomReact';
 import { createRoot, TestContext, testRootId } from '##/utils/vitest';
 
 import { Attachment, cnAttachment } from '../Attachment';
