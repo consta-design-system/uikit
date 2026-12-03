@@ -1,5 +1,29 @@
 # Changelog
 
+## v5.34.0 (03/12/2026)
+Самое важное:
+- В `mixScrollBar` добавили управлять миксином через css переменные, теперь возможно переопределить свойства миксина у любого компонента.
+- Добавили новый компонет `Transition`, заменяет `react-transition-group` только легче
+- Обновили `reatom` до версии v1000
+
+---
+
+- [fix: reatomFactoryComponent (#4199)](https://github.com/consta-design-system/uikit/commit/c1a016393142a6aaf4c435410c1e409b4749990d) - [@gizeasy](https://github.com/gizeasy)
+- [feat(MixScrollBar): managing a mixin using CSS variables (#4198)](https://github.com/consta-design-system/uikit/commit/79c07d6987d3e1e9077c1e5527caae7e3e93932f) - [@gizeasy](https://github.com/gizeasy)
+- [feat: remove react-transition-group (#4197)](https://github.com/consta-design-system/uikit/commit/e663a7c9c67c293ca52365513e70373317fe2879) - [@gizeasy](https://github.com/gizeasy)
+- [fix deps](https://github.com/consta-design-system/uikit/commit/f4246dc8f3ebb58c2de73c86c3ff5370c4452062) - [@gizeasy](https://github.com/gizeasy)
+- [feat(Avatar): refactor with reatomComponent (#4196)](https://github.com/consta-design-system/uikit/commit/c387f774653dbc71c3d22962596547bef4966038) - [@gizeasy](https://github.com/gizeasy)
+- [fix(types): fixed types for react 19 (#4195)](https://github.com/consta-design-system/uikit/commit/a8821acd2b354d33a82023b6d10dd4a4a4aaea7c) - [@gizeasy](https://github.com/gizeasy)
+- [fix(types): use React.JSX namespace instead of global JSX (#4188)](https://github.com/consta-design-system/uikit/commit/5555f2d36d263d7f51f7920cc1dbe43dd63c4467) - [@baevm](https://github.com/baevm)
+- [chore: update node version in gh-actions (#4194)](https://github.com/consta-design-system/uikit/commit/bb04a17b433506ad4e8c291582f62a380a28d734) - [@gizeasy](https://github.com/gizeasy)
+- [feat: update reatom (#4182)](https://github.com/consta-design-system/uikit/commit/dcc34d39da3008b421aaec1752b2c9cb654ddee0) - [@gizeasy](https://github.com/gizeasy)
+- [fix(Button): fixed submit event with loading (#4192)](https://github.com/consta-design-system/uikit/commit/af124aa0ab041f0adbf69e54170d36edc37c6d45) - [@gizeasy](https://github.com/gizeasy)
+- [fix(TextField): pass `inputMode` to input element (#4183)](https://github.com/consta-design-system/uikit/commit/933d145766e47d26ecb8d9b808f7331b5de170c5) - [@baevm](https://github.com/baevm)
+- [docs: fix broken anchor links in component docs (#4187)](https://github.com/consta-design-system/uikit/commit/44e9d6392b8c81b5cf0f079314c1956a2253bace) - [@baevm](https://github.com/baevm)
+- [fix(Sidebar): fix bugged animation when input with autofocus is used (#4181)](https://github.com/consta-design-system/uikit/commit/c2d666b27fe37d435ece9a7157155c86eb34a3b1) - [@baevm](https://github.com/baevm)
+
+--------------------
+
 ## v5.33.3 (21/07/2026)
 - [fix: virtual scroll on react 19 (#4180)](https://github.com/consta-design-system/uikit/commit/6a83041980eaea269403bacd612d25b794fcbd70) - [@gizeasy](https://github.com/gizeasy)
 
@@ -347,19 +371,3 @@ BREAKING CHANGE: need to update 'compute-scroll-into-view' package
 - [feat(Select): add canary component (#3907)](https://github.com/consta-design-system/uikit/commit/3ad5947067ff13daee9a0732167503f67ae2c751) - [@gizeasy](https://github.com/gizeasy)
 - [docs: replace informers (#3920)](https://github.com/consta-design-system/uikit/commit/8bf61a1d1127ba3339d2832932633b2eb054aa39) - [@alyonurchick1](https://github.com/alyonurchick1)
 - [fix(Attachment): fixes attachment actions key (#3923)](https://github.com/consta-design-system/uikit/commit/d4a2b99b36c8b123eacd7ab84a60c0488f0a0a1b) - [@baevm](https://github.com/baevm)
-
---------------------
-
-## v5.18.0 (11/04/2025)
-Самое главное:
-- В `Tabs` добавлен `getItemKey` для возможности указывать произвольный ключ.
-- Добавлены тесты для `Avatar`, `AutoComplete`, `Attachment` и `FieldComponents`.
-
----
-
-- [fix(Transition): fixed findDOMNode is not a function in react 19 (#3922)](https://github.com/consta-design-system/uikit/commit/9a071fbbf0fd24f38bdf10da4a30f531a70886ec) - [@gizeasy](https://github.com/gizeasy)
-- [test(Avatar): add tests](https://github.com/consta-design-system/uikit/commit/761ec46d442f14d75a2a90ada56cf127dff9c533) - [@gizeasy](https://github.com/gizeasy)
-- [test(AutoComplete): add tests (#3913)](https://github.com/consta-design-system/uikit/commit/f728b6a448ae2207e5cc8b75de503244b2ffda71) - [@gizeasy](https://github.com/gizeasy)
-- [docs: fix docs typos (#3902)](https://github.com/consta-design-system/uikit/commit/671d545de0ebb667d4f6a3ea87c3191b2cbf46e1) - [@baevm](https://github.com/baevm)
-- [feat(Tabs, BookmarkTabs): add getItemKey for Tabs, fix empty tabs render problem for BookmarkTabs](https://github.com/consta-design-system/uikit/commit/84649da176a7e42a8c0ac5a59c2cc0516e9eaace) - [@ZettZet](https://github.com/ZettZet)
-- [test(Attachment, FieldComponents): add tests (#3910)](https://github.com/consta-design-system/uikit/commit/38e9c667edee8b7f11b926ea555de280b135f1ef) - [@gizeasy](https://github.com/gizeasy)
