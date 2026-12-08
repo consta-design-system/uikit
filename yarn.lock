@@ -2584,23 +2584,25 @@
   resolved "https://registry.yarnpkg.com/@consta/header/-/header-3.1.0.tgz#a2937c58af238b7453a253c81c706dc2805c6688"
   integrity sha512-wo5ayLZPa9Xthv1lWBlAYVERA7AShQ0gLUxrdpbQjnYSyqQ9lPFjKF5TRMaceIcI8xVDru40EngarHTZtPL+Qg==
 
-"@consta/icons@https://pkg.pr.new/consta-design-system/icons/@consta/icons@135cb19":
-  version "1.7.1"
-  resolved "https://pkg.pr.new/consta-design-system/icons/@consta/icons@135cb19#2fe5484814cbb108e843d4430534dddf5b165ceb"
+"@consta/icons@^1.7.2":
+  version "1.7.2"
+  resolved "https://registry.yarnpkg.com/@consta/icons/-/icons-1.7.2.tgz#a94863d73226db653627b31fafe61e8659992f20"
+  integrity sha512-14Mw615C5nRKxEpdEr5/ijbM4WGiMyvsSQCRBETltW//YmW+HXkFPf7rF7O4ue44iaquVykhUphbrUghJKoyYQ==
 
-"@consta/stand@https://pkg.pr.new/consta-design-system/stand/@consta/stand@f518ce1":
-  version "0.0.163-alpha"
-  resolved "https://pkg.pr.new/consta-design-system/stand/@consta/stand@f518ce1#6eb160c87248829c0fee5a12531eb73efe649c55"
+"@consta/stand@^0.0.165":
+  version "0.0.165"
+  resolved "https://registry.yarnpkg.com/@consta/stand/-/stand-0.0.165.tgz#28e4395467b4b4fdaf27820211508c11bf4b5846"
+  integrity sha512-6z5XqmTneeAq5Oej55dpt2/p+7EJ0gwOAhmdhbYhxgQ9Ouy9j9da1dxEOrMvtCirPxgeQb9sEB/O/Asz/zar4Q==
   dependencies:
     "@consta/header" "^3.1.0"
-    "@consta/icons" "https://pkg.pr.new/consta-design-system/icons/@consta/icons@135cb19"
-    "@consta/uikit" "https://pkg.pr.new/consta-design-system/uikit/@consta/uikit@55b1010"
+    "@consta/icons" "^1.7.2"
+    "@consta/uikit" "^5.34.0"
     "@mdx-js/loader" "^2.3.0"
     "@mdx-js/react" "^2.3.0"
     "@oclif/command" "^1.8.22"
     "@pmmmwh/react-refresh-webpack-plugin" "^0.5.10"
     "@reatom/core" "^1001.3.0"
-    "@reatom/react" "https://pkg.pr.new/@reatom/react@8e287d5"
+    "@reatom/react" "^1001.0.1"
     "@svgr/core" "^6.5.1"
     "@svgr/plugin-jsx" "^6.5.1"
     "@svgr/plugin-prettier" "^6.5.1"
@@ -2657,17 +2659,15 @@
     webpack-manifest-plugin "^5.0.0"
     workbox-webpack-plugin "^6.4.1"
 
-"@consta/table@https://pkg.pr.new/consta-design-system/table/@consta/table@d6eb218":
-  version "0.8.1"
-  resolved "https://pkg.pr.new/consta-design-system/table/@consta/table@d6eb218#3513d3a0d809161bacf3b0f63f8edecb1b784b2c"
+"@consta/table@^0.9.0":
+  version "0.9.0"
+  resolved "https://registry.yarnpkg.com/@consta/table/-/table-0.9.0.tgz#a57d9785e92973f338bccec06f17b3458b2294cd"
+  integrity sha512-kUabjU3DWCScL0JqLse+xmcgN6Wfa+CP4zogOx2N01z6dHHr0EWvmtEVFlVMhSGSpw+Yec4BIRiAFx7mtkurVQ==
 
-"@consta/uikit@https://pkg.pr.new/consta-design-system/uikit/@consta/uikit@55b1010":
-  version "5.34.0-alpha.2"
-  resolved "https://pkg.pr.new/consta-design-system/uikit/@consta/uikit@55b1010#4c8ea10bcc1cdf0252e02a9de2f5bec287c15fc1"
-
-"@consta/uikit@https://pkg.pr.new/consta-design-system/uikit/@consta/uikit@d48dc46":
-  version "5.34.0-alpha.2"
-  resolved "https://pkg.pr.new/consta-design-system/uikit/@consta/uikit@d48dc46#d4d9937803363c4882eab9f6d0b86434b76217ea"
+"@consta/uikit@^5.34.0":
+  version "5.34.0"
+  resolved "https://registry.yarnpkg.com/@consta/uikit/-/uikit-5.34.0.tgz#dd29999bdb4f2240e204c7800b5763c94f358706"
+  integrity sha512-1tV+xipUcETTSz2WMPTFvuSc5EhpLMt0UmpwJIwXVaZuM8WHCr4pGq8C+F+7VbptcCSu6WUge3wXwz6G3QMlDA==
 
 "@cspell/cspell-bundled-dicts@8.16.1":
   version "8.16.1"
@@ -4009,9 +4009,10 @@
   optionalDependencies:
     idb-keyval "^6.2.4"
 
-"@reatom/react@https://pkg.pr.new/@reatom/react@8e287d5":
+"@reatom/react@^1001.0.1":
   version "1001.0.1"
-  resolved "https://pkg.pr.new/@reatom/react@8e287d5#c117ec42f9997da2e3287f9d0e2a22512b044150"
+  resolved "https://registry.yarnpkg.com/@reatom/react/-/react-1001.0.1.tgz#a5159652b6bc2b2a32e06f02902a0a1b4ae45995"
+  integrity sha512-xU5diWeNIrVmJs5a5G6RTPOAz3OhPTtT7iqswPKJs5tGEahf2tCWo25JKEALv79pG0eqTGGJ5W/k7llweOhe3g==
 
 "@rolldown/binding-android-arm-eabi@1.2.7":
   version "1.2.7"
