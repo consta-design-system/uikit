@@ -24,6 +24,7 @@ const itemTestId = (id: string) => `group-item-${id}`;
 const renderNode = (items: Item[]) => (
   <reatomContext.Provider value={top()}>
     <TransitionGroup
+      animateOnMount
       items={items}
       timeout={timeout}
       getItemKey={(item) => item.id}

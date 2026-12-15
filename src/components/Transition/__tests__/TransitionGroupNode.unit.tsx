@@ -22,7 +22,11 @@ const TransitionNode = ({
   label,
   ...transitionProps
 }: { id: string; label?: string } & Partial<TransitionProps>) => (
-  <Transition {...transitionProps} timeout={transitionProps.timeout ?? timeout}>
+  <Transition
+    animateOnMount
+    timeout={transitionProps.timeout ?? timeout}
+    {...transitionProps}
+  >
     {(status) => (
       <div data-testid={nodeTestId(id)} data-status={status}>
         {label ?? id}
@@ -33,7 +37,7 @@ const TransitionNode = ({
 
 const renderNode = (nodes: React.ReactNode) => (
   <reatomContext.Provider value={top()}>
-    <TransitionGroupNode>{nodes}</TransitionGroupNode>
+    <TransitionGroupNode animateOnMount>{nodes}</TransitionGroupNode>
   </reatomContext.Provider>
 );
 
@@ -186,6 +190,7 @@ describe('Компонент TransitionGroupNode', () => {
 
       renderComponent(ctx, [
         <TransitionNode
+          animateOnMount
           key="a"
           id="a"
           onEntering={onEntering}

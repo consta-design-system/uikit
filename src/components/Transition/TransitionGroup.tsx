@@ -1,4 +1,12 @@
-import { action, atom, computed, effect, peek } from '@reatom/core';
+import {
+  action,
+  atom,
+  computed,
+  effect,
+  peek,
+  sleep,
+  wrap,
+} from '@reatom/core';
 import React, { memo } from 'react';
 
 import { factoryComponent } from '##/utils/state';
@@ -8,6 +16,7 @@ import { Transition, TransitionProps, TransitionStatus } from './Transition';
 export type RenderItem<T> = (
   item: T,
   animate: TransitionStatus,
+  appear: boolean,
 ) => React.ReactNode;
 
 export type TransitionGroupProps<T> = {
@@ -17,6 +26,7 @@ export type TransitionGroupProps<T> = {
   getItemKey: (item: T) => React.Key;
   timeout?: TransitionProps['timeout'];
   unmountOnExit?: boolean;
+  animateOnMount?: boolean;
 };
 
 type ItemStatus = 'entering' | 'entered' | 'exiting';
@@ -37,6 +47,7 @@ type TransitionGroupItemProps = {
   handleExited: (key: React.Key) => void;
   id: string;
   unmountOnExit?: boolean;
+  animateOnMount: boolean;
 };
 
 const TransitionGroupItem = memo(
@@ -49,6 +60,7 @@ const TransitionGroupItem = memo(
     handleExited,
     id,
     unmountOnExit,
+    animateOnMount,
   }: TransitionGroupItemProps) => {
     return (
       <Transition
@@ -57,9 +69,9 @@ const TransitionGroupItem = memo(
         unmountOnExit={unmountOnExit}
         onEntered={() => handleEntered(id)}
         onExited={() => handleExited(id)}
-        animateOnMount
+        animateOnMount={animateOnMount}
       >
-        {(animate) => renderItem(item, animate)}
+        {(animate, appear) => renderItem(item, animate, appear)}
       </Transition>
     );
   },
@@ -68,8 +80,10 @@ const TransitionGroupItem = memo(
 const TransitionGroupInner = factoryComponent<
   HTMLElement,
   TransitionGroupProps<unknown>
->((_, propsAtom) => {
+>(({ animateOnMount }, propsAtom) => {
   const items = atom<ItemsMap<unknown>>({});
+
+  const animateOnMountAtom = atom(!!animateOnMount);
 
   const propsItems = computed(() => propsAtom().items);
 
@@ -153,8 +167,14 @@ const TransitionGroupInner = factoryComponent<
     processItems();
   });
 
-  return ({ timeout, unmountOnExit }) =>
-    Object.entries(items()).map(([key, entry]) => {
+  effect(async () => {
+    await wrap(sleep(2));
+    animateOnMountAtom.set(true);
+  });
+
+  return ({ timeout, unmountOnExit }) => {
+    const animateOnMount = animateOnMountAtom();
+    return Object.entries(items()).map(([key, entry]) => {
       return (
         <TransitionGroupItem
           key={key}
@@ -166,9 +186,11 @@ const TransitionGroupInner = factoryComponent<
           renderItem={renderItem}
           handleEntered={handleEntered}
           handleExited={handleExited}
+          animateOnMount={animateOnMount}
         />
       );
     });
+  };
 });
 
 export const TransitionGroup = TransitionGroupInner as <T>(
