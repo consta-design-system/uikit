@@ -1,10 +1,11 @@
-import { action, atom, computed, effect, peek } from '@reatom/core';
+import { action, atom, computed, effect, peek, sleep } from '@reatom/core';
 import React, { memo } from 'react';
 
 import { factoryComponent } from '##/utils/state';
 
 export type TransitionGroupNodeProps = {
   children: React.ReactNode;
+  animateOnMount?: boolean;
 };
 
 type ItemStatus = 'entering' | 'entered' | 'exiting';
@@ -35,6 +36,7 @@ type TransitionGroupNodeItemProps = {
   handleEntered: (key: React.Key) => void;
   handleExited: (key: React.Key) => void;
   id: string;
+  animateOnMount: boolean;
 };
 
 const TransitionGroupNodeItem = memo(
@@ -44,6 +46,7 @@ const TransitionGroupNodeItem = memo(
     handleEntered,
     handleExited,
     id,
+    animateOnMount,
   }: TransitionGroupNodeItemProps) => {
     if (!React.isValidElement<TransitionChildProps>(node)) {
       return node;
@@ -60,7 +63,7 @@ const TransitionGroupNodeItem = memo(
         node.props.onExited?.();
         handleExited(id);
       },
-      animateOnMount: true,
+      animateOnMount,
     });
   },
 );
@@ -68,12 +71,13 @@ const TransitionGroupNodeItem = memo(
 const TransitionGroupNodeInner = factoryComponent<
   HTMLElement,
   TransitionGroupNodeProps
->((_, propsAtom) => {
+>(({ animateOnMount }, propsAtom) => {
   const items = atom<ItemsMap>({});
 
   // отслеживает изменение содержимого children (новую ссылку),
   // чтобы обновлять node у существующих ключей без повторной анимации
   const propsChildren = computed(() => propsAtom().children);
+  const animateOnMountAtom = atom(!!animateOnMount);
 
   const processItems = action(() => {
     const props = peek(propsAtom);
@@ -160,6 +164,11 @@ const TransitionGroupNodeInner = factoryComponent<
     processItems();
   });
 
+  effect(async () => {
+    await sleep(2);
+    animateOnMountAtom.set(true);
+  });
+
   return () =>
     Object.entries(items()).map(([key, entry]) => {
       return (
@@ -170,6 +179,7 @@ const TransitionGroupNodeInner = factoryComponent<
           in={entry.status !== 'exiting'}
           handleEntered={handleEntered}
           handleExited={handleExited}
+          animateOnMount={animateOnMountAtom()}
         />
       );
     });

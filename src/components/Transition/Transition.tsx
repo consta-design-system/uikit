@@ -15,7 +15,7 @@ import { factoryComponent } from '##/utils/state';
 export type TransitionStatus = 'entering' | 'entered' | 'exiting' | 'exited';
 
 export type TransitionProps = {
-  children: (status: TransitionStatus) => React.ReactNode;
+  children: (status: TransitionStatus, appear: boolean) => React.ReactNode;
   timeout: number;
   in?: boolean;
   unmountOnExit?: boolean;
@@ -32,7 +32,7 @@ export const Transition = factoryComponent<HTMLElement, TransitionProps>(
       !animateOnMount && inProp ? 'entered' : 'exited',
     );
 
-    const transitionInAtom = computed(() => propsAtom().in);
+    const transitionInAtom = computed(() => !!propsAtom().in);
 
     const transitionRun = action(async () => {
       if (transitionInAtom() && status() !== 'entered') {
@@ -75,12 +75,13 @@ export const Transition = factoryComponent<HTMLElement, TransitionProps>(
 
     return ({ unmountOnExit, in: inProp, children }) => {
       const statusState = status();
+      const appear = transitionInAtom();
 
       if (inProp === false && statusState === 'exited' && unmountOnExit) {
         return null;
       }
 
-      return children(statusState);
+      return children(statusState, appear);
     };
   },
 );
