@@ -1,4 +1,12 @@
-import { action, atom, computed, effect, peek, sleep } from '@reatom/core';
+import {
+  action,
+  atom,
+  computed,
+  effect,
+  peek,
+  sleep,
+  wrap,
+} from '@reatom/core';
 import React, { memo } from 'react';
 
 import { factoryComponent } from '##/utils/state';
@@ -160,7 +168,7 @@ const TransitionGroupInner = factoryComponent<
   });
 
   effect(async () => {
-    await sleep(2);
+    await wrap(sleep(2));
     animateOnMountAtom.set(true);
   });
 
