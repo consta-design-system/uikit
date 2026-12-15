@@ -1,5 +1,11 @@
 # Changelog
 
+## v5.35.0 (15/12/2026)
+- [feat: add appear status, add animateOnMount for TransitionGroup and TransitionGroupNode (#4203)](https://github.com/consta-design-system/uikit/commit/24571c9c1b7238a3ad05db534b8d28b196072a21) - [@gizeasy](https://github.com/gizeasy)
+- [chore: update deps (#4201)](https://github.com/consta-design-system/uikit/commit/c5be5fe80e8dbab97161b565653d159710490ae2) - [@gizeasy](https://github.com/gizeasy)
+
+--------------------
+
 ## v5.34.0 (03/12/2026)
 Самое важное:
 - В `mixScrollBar` добавили управлять миксином через css переменные, теперь возможно переопределить свойства миксина у любого компонента.
@@ -359,15 +365,3 @@ BREAKING CHANGE: need to update 'compute-scroll-into-view' package
 - [fix(Select, Combobox): fixed unfocus in firefox (#3939)](https://github.com/consta-design-system/uikit/commit/4470abaa8ea8a2d6cda8e7e9c7fca715d762bbf9) - [@gizeasy](https://github.com/gizeasy)
 - [feat(Tooltip): adds container prop (#3930)](https://github.com/consta-design-system/uikit/commit/daf1cbe28273b3d18017f681352932a70208b547) - [@baevm](https://github.com/baevm)
 - [chore: fixed build](https://github.com/consta-design-system/uikit/commit/42801758a1893b7e695d56b8e0f888592becfc27) - [@gizeasy](https://github.com/gizeasy)
-
---------------------
-
-## v5.19.0 (05/05/2025)
-Самое важное:
-- Добавлен новый компонент `Select(canary)` который обеспечивает функционал `Combobox` и `Select`.
-
----
-
-- [feat(Select): add canary component (#3907)](https://github.com/consta-design-system/uikit/commit/3ad5947067ff13daee9a0732167503f67ae2c751) - [@gizeasy](https://github.com/gizeasy)
-- [docs: replace informers (#3920)](https://github.com/consta-design-system/uikit/commit/8bf61a1d1127ba3339d2832932633b2eb054aa39) - [@alyonurchick1](https://github.com/alyonurchick1)
-- [fix(Attachment): fixes attachment actions key (#3923)](https://github.com/consta-design-system/uikit/commit/d4a2b99b36c8b123eacd7ab84a60c0488f0a0a1b) - [@baevm](https://github.com/baevm)
